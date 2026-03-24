@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: url("https://www.infomoney.com.br/wp-content/uploads/2019/06/opcoes.jpg?w=900&quality=70&strip=all");
+    background-size: cover; /* faz a imagem preencher toda a tela, mesmo que precise cortar partes */ 
+    background-position: center; /* centraliza a imagem no meio da tela */
+    background-repeat: no-repeat; /* impede a imagem de repetir em mosaico (sem isso a tela fica cheia de cópias) */
+
+    height: 100vh; /* isso garante que o body ocupe a tela inteira. vh = altura da tela */
+    display: flex; /* ativa o modo flexbox */
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: center; /* centraliza verticalmente */
+}
+
+.container{
+    background: rgba(0,0,0,0.40); /* vermelho, verde, azul, transparencia */
+    backdrop-filter: blur(2px); /* efeito vidro  */
+    padding: 30px; /* espaço dentro da caixa */
+    border-radius: 16px; /* arredonda os cantos da caixa */
+    text-align: center; /* centraliza o texto dentro da caixa. */
+    color: white;
+    box-shadow: 0 0 30px rgba(0,0,0,6); /* efeitos de sombra ao redor do elementos */
+}
+
+button{
+    font-size: 25px; 
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer; /* faz o mouse virar a “mãozinha” */
+    transition: 0.4s; 
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+hr {
+    margin-bottom: 10px;
+    opacity: 0.5;
+}
+
+#call{
+    background-color: #00ff6a; 
+    color: white;
+}
+
+#call:hover{
+    transform: scale(1.15); /* faz o botão aumentar quando o cursor passa */
+    box-shadow: 0 0 25px #00ff6a;
+}
+
+#put{
+    background-color: #ff0101; 
+    color: white;
+}
+
+#put:hover{
+    transform: scale(1.15);
+    box-shadow: 0 0 25px #ff0101;
+}
+
+#hold{
+    background-color: #ffffff; 
+    color: white;
+}
+
+#hold:hover{
+    transform: scale(1.15);
+    box-shadow: 0 0 25px #ffffff;
+}
+
+p{
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+#market-live, #wins, #losses{
+    font-size: 20px;
+    margin-left: 8px;
+}
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Decision Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Market Simulator</h1>
+        <hr>
+
+        <button id="call" onclick="optionUser('call')">⬆️</button>
+        <button id="hold" onclick="optionUser('hold')">➡️</button>
+        <button id="put" onclick="optionUser('put')">⬇️</button>
+
+        <p>Market: <span id="market-live">?</span></p>
+        <p>Wins: <span id="wins">0</span></p>
+        <p>Losses: <span id="losses">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
